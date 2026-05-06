@@ -7,3 +7,11 @@ html {
 body {
   margin: 0;
 }
+
+.cms-editor-large .ck-editor__editable {
+  min-height: 380px;
+}
+
+.ck-editor__editable {
+  min-height: 180px;
+}
