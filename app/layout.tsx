@@ -12,7 +12,10 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const siteUrl = "https://pokharelmadhusudan.com.np";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: {
     default: "Madhusudan Pokharel | QA/QC & Production Officer",
     template: "%s | Madhusudan Pokharel",
@@ -31,10 +34,13 @@ export const metadata: Metadata = {
     "ISO 22000",
     "ISO/IEC 17025",
     "Food Technology Nepal",
+    "Food Quality Control",
+    "Food Production Officer",
   ],
   authors: [{ name: "Madhusudan Pokharel" }],
   creator: "Madhusudan Pokharel",
   publisher: "Madhusudan Pokharel",
+  applicationName: "Madhusudan Pokharel Portfolio",
   icons: {
     icon: "/favicon.svg",
     shortcut: "/favicon.svg",
@@ -44,19 +50,32 @@ export const metadata: Metadata = {
     title: "Madhusudan Pokharel | QA/QC & Production Officer",
     description:
       "Food Technology professional specializing in QA, QC, GMP, HACCP, ISO systems, audits, documentation, and production operations.",
+    url: siteUrl,
+    siteName: "Madhusudan Pokharel Portfolio",
     type: "website",
     locale: "en_US",
-    siteName: "Madhusudan Pokharel Portfolio",
+    images: [
+      {
+        url: "/madhusudan.jpeg",
+        width: 1200,
+        height: 630,
+        alt: "Madhusudan Pokharel Portfolio",
+      },
+    ],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "Madhusudan Pokharel | QA/QC & Production Officer",
     description:
       "Food Technology professional specializing in QA, QC, food safety, HACCP, GMP, and production operations.",
+    images: ["/madhusudan.jpeg"],
   },
   robots: {
     index: true,
     follow: true,
+  },
+  alternates: {
+    canonical: siteUrl,
   },
 };
 
