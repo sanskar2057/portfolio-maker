@@ -141,7 +141,7 @@ export default function Home() {
     const link = document.createElement("a");
 
     link.href = blobUrl;
-    link.download = "Madhusudan-Pokharel-Resume.pdf";
+    link.download = `${portfolio.name.replaceAll(" ", "-")}-Resume.pdf`;
     document.body.appendChild(link);
     link.click();
 
@@ -590,7 +590,7 @@ export default function Home() {
                   style={{ color: primaryColor }}
                 >
                   <MailIcon />
-                  Email Madhusudan
+                  Email
                 </a>
 
                 <a

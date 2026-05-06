@@ -1,9 +1,9 @@
 ````md
-# Madhusudan Pokharel Portfolio
+# Portfolio Maker
 
-A modern personal portfolio and CMS website for **Madhusudan Pokharel**, a Food Technology professional focused on **QA/QC, food safety, GMP, HACCP, ISO systems, audits, documentation, and production operations**.
+A reusable dynamic portfolio and CMS website built with Next.js, Firebase, Firestore, Cloudinary, CKEditor, and Tailwind CSS.
 
-This project includes a fully responsive public portfolio website and a protected admin CMS for managing portfolio content dynamically.
+It can be customized for any professional by updating content from the protected admin CMS.
 
 ---
 
@@ -86,8 +86,6 @@ lib/
 
 public/
   favicon.svg
-  madhusudan.jpeg
-  madhusudan-resume.pdf
 ````
 
 ---
@@ -385,29 +383,6 @@ The admin CMS supports:
 * Projects management
 * Education management
 
----
-
-# Portfolio Owner
-
-## Madhusudan Pokharel
-
-QA/QC & Production Officer
-Kathmandu, Bagmati, Nepal
-
-### Contact
-
-```txt
-Email: msnpkrl@gmail.com
-Phone: +977-9848683601
-```
-
-LinkedIn:
-
-```txt
-https://www.linkedin.com/in/madhusudan-p-60b0082a5/
-```
-
----
 
 # Notes
 

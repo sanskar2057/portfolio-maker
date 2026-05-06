@@ -12,63 +12,51 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const siteUrl = "https://pokharelmadhusudan.com.np";
+const siteUrl = "https://portfolio-maker.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Madhusudan Pokharel | QA/QC & Production Officer",
-    template: "%s | Madhusudan Pokharel",
+    default: "Portfolio Maker | Dynamic Portfolio CMS",
+    template: "%s | Portfolio Maker",
   },
   description:
-    "Professional portfolio of Madhusudan Pokharel, a Food Technology graduate and QA/QC & Production Officer experienced in GMP, HACCP, ISO 22000, ISO/IEC 17025, audits, food safety, and production operations.",
+    "A dynamic portfolio maker built with Next.js, Firebase, Firestore, Cloudinary, and Tailwind CSS. Create and manage portfolio content through a protected admin CMS.",
   keywords: [
-    "Madhusudan Pokharel",
-    "Food Technologist",
-    "QA Officer Nepal",
-    "QC Officer Nepal",
-    "Production Officer",
-    "Food Safety",
-    "HACCP",
-    "GMP",
-    "ISO 22000",
-    "ISO/IEC 17025",
-    "Food Technology Nepal",
-    "Food Quality Control",
-    "Food Production Officer",
+    "Portfolio Maker",
+    "Dynamic Portfolio",
+    "Portfolio CMS",
+    "Next.js Portfolio",
+    "Firebase Portfolio",
+    "Firestore CMS",
+    "Cloudinary Upload",
+    "Personal Portfolio Builder",
+    "Developer Portfolio",
+    "Professional Portfolio",
   ],
-  authors: [{ name: "Madhusudan Pokharel" }],
-  creator: "Madhusudan Pokharel",
-  publisher: "Madhusudan Pokharel",
-  applicationName: "Madhusudan Pokharel Portfolio",
+  authors: [{ name: "Portfolio Maker" }],
+  creator: "Portfolio Maker",
+  publisher: "Portfolio Maker",
+  applicationName: "Portfolio Maker",
   icons: {
     icon: "/favicon.svg",
     shortcut: "/favicon.svg",
     apple: "/favicon.svg",
   },
   openGraph: {
-    title: "Madhusudan Pokharel | QA/QC & Production Officer",
+    title: "Portfolio Maker | Dynamic Portfolio CMS",
     description:
-      "Food Technology professional specializing in QA, QC, GMP, HACCP, ISO systems, audits, documentation, and production operations.",
+      "A reusable dynamic portfolio website with protected admin CMS, Firebase authentication, Firestore content management, Cloudinary uploads, blogs, and theme customization.",
     url: siteUrl,
-    siteName: "Madhusudan Pokharel Portfolio",
+    siteName: "Portfolio Maker",
     type: "website",
     locale: "en_US",
-    images: [
-      {
-        url: "/madhusudan.jpeg",
-        width: 1200,
-        height: 630,
-        alt: "Madhusudan Pokharel Portfolio",
-      },
-    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Madhusudan Pokharel | QA/QC & Production Officer",
+    title: "Portfolio Maker | Dynamic Portfolio CMS",
     description:
-      "Food Technology professional specializing in QA, QC, food safety, HACCP, GMP, and production operations.",
-    images: ["/madhusudan.jpeg"],
+      "Create and manage a dynamic portfolio using Next.js, Firebase, Firestore, Cloudinary, and Tailwind CSS.",
   },
   robots: {
     index: true,

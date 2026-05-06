@@ -55,68 +55,31 @@ export type PortfolioData = {
 };
 
 export const defaultPortfolioData: PortfolioData = {
-    name: "Madhusudan Pokharel",
-    role: "QA Executive & Sr. Production Officer",
-    badge: "Food Technology • QA/QC • Production",
-    subtitle:
-        "Food QC, QA, and production professional experienced in GMP, HACCP, ISO 22000 systems, audits, SOP development, CCP monitoring, and audit-ready documentation for safe and efficient food processing.",
-    about:
-        "Madhusudan Pokharel is a Food Technology graduate with practical experience in quality control, quality assurance, laboratory testing, production supervision, hygiene monitoring, and regulatory compliance. He works closely with production, procurement, logistics, and QA teams to maintain safe, traceable, and efficient food operations.",
-    email: "msnpkrl@gmail.com",
-    phone: "+977-9848683601",
-    location: "Kathmandu, Bagmati",
-    linkedinUrl: "https://www.linkedin.com/in/madhusudan-p-60b0082a5/",
-    resumeUrl: "/madhusudan-resume.pdf",
-    profileImageUrl: "/madhusudan.jpeg",
+    name: "",
+    role: "",
+    badge: "",
+    subtitle: "",
+    about: "",
+    email: "",
+    phone: "",
+    location: "",
+    linkedinUrl: "",
+    resumeUrl: "",
+    profileImageUrl: "",
     primaryColor: "#10291d",
     secondaryColor: "#1f5f3b",
+
     blogs: [],
-    experiences: [
-        {
-            id: crypto.randomUUID(),
-            role: "QA Executive, Sr. Production Officer",
-            company: "Meat Makers",
-            date: "Apr 2026 – Present",
-            location: "Kathmandu",
-            points: [
-                "Oversee QA/QC activities and production operations in food processing.",
-                "Monitor hygiene, food safety, and production standards across daily operations.",
-                "Support process improvements, documentation, and team coordination.",
-                "Ensure production efficiency while maintaining quality and safety compliance.",
-            ],
-        },
-    ],
 
-    skills: [
-        "GMP",
-        "HACCP",
-        "ISO 22000",
-        "ISO/IEC 17025",
-        "Food Safety",
-        "Quality Control",
-    ],
+    experiences: [],
 
-    certifications: [
-        "FSMS Internal Auditor — Quality Excel",
-        "Industry Expectations and Basic Lean Six Sigma — Globus Certification",
-    ],
+    skills: [],
 
-    projects: [
-        {
-            id: crypto.randomUUID(),
-            title: "Inspecting Officer",
-            desc: "Worked as a quality inspecting officer for Baltic Control Nepal.",
-        },
-    ],
+    certifications: [],
 
-    education: [
-        {
-            id: crypto.randomUUID(),
-            school: "National College of Food Science and Technology",
-            degree: "Bachelor's in Food Technology",
-            year: "2023",
-        },
-    ],
+    projects: [],
+
+    education: [],
 };
 
 const portfolioRef = doc(db, "portfolio", "main");
