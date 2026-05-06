@@ -69,12 +69,12 @@ export default function LoginPage() {
                     </button>
                 </div>
 
-                <p className="mt-5 text-sm text-gray-600">
+                {/* <p className="mt-5 text-sm text-gray-600">
                     No account?{" "}
                     <Link href="/admin/register" className="font-semibold text-[#10291d] underline">
                         Register
                     </Link>
-                </p>
+                </p> */}
             </form>
         </main>
     );
