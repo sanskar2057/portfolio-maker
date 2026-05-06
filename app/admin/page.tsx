@@ -8,7 +8,7 @@ import { HexColorPicker } from "react-colorful";
 import { auth } from "@/lib/firebase";
 import { onAuthStateChanged, signOut, type User } from "firebase/auth";
 import { useRouter } from "next/navigation";
-
+import Image from "next/image";
 const RichTextEditor = dynamic(() => import("./rich-text-editor"), {
     ssr: false,
 });
@@ -473,12 +473,15 @@ export default function AdminPage() {
                                     </label>
 
                                     <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
-                                        <div className="h-24 w-24 overflow-hidden rounded-2xl border border-gray-200 bg-white">
+                                        <div className="h-24 w-24 overflow-hidden rounded-2xl border border-gray-200 bg-white relative">
                                             {form.profileImageUrl ? (
-                                                <img
+                                                <Image
                                                     src={form.profileImageUrl}
                                                     alt="Profile preview"
-                                                    className="h-full w-full object-cover"
+                                                    fill
+                                                    className="object-cover"
+                                                    sizes="96px"       
+                                                    priority={false}
                                                 />
                                             ) : (
                                                 <div className="flex h-full w-full items-center justify-center text-xs text-gray-400">
@@ -853,29 +856,29 @@ function EditorField({
 }
 
 function CmsSection({
-  title,
-  onAdd,
-  children,
+    title,
+    onAdd,
+    children,
 }: {
-  title: string;
-  onAdd: () => void;
-  children: React.ReactNode;
+    title: string;
+    onAdd: () => void;
+    children: React.ReactNode;
 }) {
-  return (
-    <section className="rounded-3xl border border-gray-200 bg-white p-6 shadow-sm">
-      <div className="mb-6 flex flex-col justify-between gap-4 border-b border-gray-100 pb-4 md:flex-row md:items-center">
-        <h2 className="text-2xl font-bold text-[#10291d]">{title}</h2>
+    return (
+        <section className="rounded-3xl border border-gray-200 bg-white p-6 shadow-sm">
+            <div className="mb-6 flex flex-col justify-between gap-4 border-b border-gray-100 pb-4 md:flex-row md:items-center">
+                <h2 className="text-2xl font-bold text-[#10291d]">{title}</h2>
 
-        <button
-          type="button"
-          onClick={onAdd}
-          className="w-fit rounded-xl bg-[#10291d] px-5 py-3 font-semibold text-white transition hover:opacity-90"
-        >
-          + Add {title}
-        </button>
-      </div>
+                <button
+                    type="button"
+                    onClick={onAdd}
+                    className="w-fit rounded-xl bg-[#10291d] px-5 py-3 font-semibold text-white transition hover:opacity-90"
+                >
+                    + Add {title}
+                </button>
+            </div>
 
-      <div className="grid gap-5">{children}</div>
-    </section>
-  );
+            <div className="grid gap-5">{children}</div>
+        </section>
+    );
 }
